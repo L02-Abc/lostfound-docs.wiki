@@ -3,6 +3,14 @@
 ## 🏷️ Project Name & Slogan
 **Lost & Found HCMUT** - "Find fast. Return right."
 
+- **Name:** Lost & Found @ HCMUT  
+- **Slogan:** “Find fast. Return right.”  
+- **Problem:** Students frequently lose belongings around campus, but finding the rightful owner is inefficient and unorganized through social media posts.  
+- **Solution:** A campus-specific lost-and-found platform featuring threaded posts by building, OTP-based HCMUT email login, anonymous chat, and secure claim verification.  
+- **Target Users:** HCMUT students, staff, and campus security offices. 
+
+---
+
 ## 🚀 Purpose and Goals
 
 ### 🎯 Purpose
