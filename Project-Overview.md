@@ -3,7 +3,7 @@
 ## 🏷️ Project Name & Slogan
 **Lost & Found HCMUT** - "Find fast. Return right."
 
-## 🎯 Purpose and Goals
+## 🚀 Purpose and Goals
 
 ### 🎯 Purpose
 The application is designed to support Bach Khoa University students in efficiently locating and recovering lost items through a centralized digital platform.
