@@ -28,3 +28,7 @@ Lost & Found HCMUT is a **Mobile application"" that connects students who have l
 Users can post details (item name, photo, location, date), search by category or keyword, and contact the finder/owner through a built-in chat feature.
 
 ## 🖼️ Concept Image / Screenshot
+
+---
+
+[⬅️ Back to Home](./Home)
