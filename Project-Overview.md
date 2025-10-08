@@ -12,7 +12,7 @@
 ## 🚀 Purpose and Goals
 
 ### 🎯 Purpose
-The application is designed to support Bach Khoa University students in efficiently locating and recovering lost items through a centralized digital platform.
+The application streamlines the process of locating and recovering lost items at Bach Khoa University through a centralized platform, reducing confusion and fostering trust among users.
 
 ### 🧭 Goals
 - A smart solution to replace messy and ineffective Facebook lost-and-found posts.
