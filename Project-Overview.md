@@ -15,3 +15,7 @@ The application is designed to support Bach Khoa University students in efficien
 - Encourage honesty and responsibility in returning found belongings.
 
 ---
+
+## 📱 Short App Description
+
+Lost & 
