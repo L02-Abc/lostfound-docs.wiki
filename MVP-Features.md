@@ -1,6 +1,6 @@
 # Lost & Found HCMUT — MVP Features
 
-## 🧩 Must-have MVP Features list
+## Must-have MVP features list
 - **User registration & verification (University email OTP only)**  
 - **Anonymous alias for public display**  
 - **Different "threads" for each building in the campus (H1, H2, H3, H6)**  
@@ -15,7 +15,7 @@
 
 ---
 
-## 🧮 Impact–Effort Matrix
+## Impact–Effort matrix
 
 Visual reference for prioritizing MVP features.
 
