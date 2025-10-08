@@ -25,7 +25,22 @@ A11 --> B1
     B5 --> B6[Send push notification to subscriber]
   end
 
-B6 --> C1
+B6 --> P1
+
+subgraph Post[Create post]
+    P1[Open app dashboard] --> P2[Select building thread H1–H6]
+    P2 --> P3[Tap Create Post]
+    P3 --> P4[Enter item info: floor, nearest room, time found]
+    P4 --> P5[Optionally upload image and add some description]
+    P5 --> P6[Submit form]
+    P6 --> P7{All required fields valid?}
+    P7 -- No --> P8[Show validation error]
+    P7 -- Yes --> P9[Save post to database with status OPEN]
+    P9 --> P10[Notify all users subscribed to that building]
+    P10 --> P11[Show confirmation and return to dashboard]
+  end
+
+P11 --> C1
 
   subgraph Claim[Claim submission]
     C1[View post detail] --> C2[Tap claim]
