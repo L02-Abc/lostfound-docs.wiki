@@ -14,7 +14,7 @@ flowchart TD
     A10 --> A11[Redirect to dashboard]
   end
 
-%%  A11 --> B1
+A11 --> B1
 
   subgraph Sub[Subscribe to threads]
     B1[Dashboard shows building list: H1 H2 H3 H6]
@@ -25,7 +25,7 @@ flowchart TD
     B5 --> B6[Send push notification to subscriber]
   end
 
-%%  B6 --> C1
+B6 --> C1
 
   subgraph Claim[Claim submission]
     C1[View post detail] --> C2[Tap claim]
