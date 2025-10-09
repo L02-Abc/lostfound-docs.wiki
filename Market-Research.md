@@ -1,4 +1,4 @@
-## 🧭 Market Research — Lost & Found App Landscape
+## Market Research — Lost & Found App Landscape
 
 <table>
 <thead>
@@ -142,12 +142,13 @@
 
 ---
 
-### 🔍 Insights & Opportunities
+### Insights & Opportunities
 
-Analysis of existing Lost &amp; Found platforms reveals that most focus on <b>global or enterprise use</b>, lacking <b>tight-knit, trustworthy communities</b> in smaller environments like universities.  
+Analysis of existing Lost &amp; Found platforms reveals that most focus on <b>global or enterprise use</b>, lacking <b>tight-knit, trustworthy communities</b> in smaller environments like universities → **our solution ensures only verified HCMUT members participate**
+
 Students often need a <b>centralized, fast, and easy-to-use system</b> to post and recover lost items — while maintaining <b>anonymity, verification, and transparency</b>.
 
-#### 👉 Opportunity
+#### Opportunity
 
 The <b>Lost and Found – HCMUT</b> app can become the <b>first dedicated internal platform</b> for students at <b>Ho Chi Minh City University of Technology</b>, with several distinct advantages:
 
