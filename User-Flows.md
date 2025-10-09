@@ -1,4 +1,3 @@
-[#6](https://github.com/L02-Abc/lostfound-docs/issues/6)
 
 ```mermaid
 flowchart TD
@@ -60,3 +59,6 @@ P11 --> C1
     C11 --> C14[Close post]
     C12 --> C15[End]
   end
+```
+
+[⬅️ Back to Home](./Home)
