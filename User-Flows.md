@@ -1,4 +1,4 @@
-[#6](https://github.com/Khang1309/lostfound-docs/issues/6)
+[#6](https://github.com/L02-Abc/lostfound-docs/issues/6)
 
 ```mermaid
 flowchart TD
