@@ -1,4 +1,4 @@
-++ [Home](link-trang-chu)
+++ [Home](https://github.com/L02-Abc/lostfound-docs/wiki)
 
 # Project Overview
 
