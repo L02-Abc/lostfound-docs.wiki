@@ -153,7 +153,7 @@ The <b>Lost and Found – HCMUT</b> app can become the <b>first dedicated intern
 
 <ul>
 <li><b>Email verification (@hcmut.edu.vn)</b> for credibility</li>
-<li><b>Anonymous &amp</b> to reduce hesitation</li>
+<li><b>Anonymous</b> to reduce hesitation</li>
 <li><b>Thread-based posts by building/area</b> for quick filtering</li>
 <li><b>Instant notifications &amp; verified claims</b> to minimize scams</li>
 </ul>
