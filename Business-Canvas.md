@@ -35,8 +35,9 @@ This presents a strong opportunity for **Lost & Found HCMUT** to become the mode
 ---
 
 ## Visual Canvas Diagram
-[View Business Model Canvas ](https://www.figma.com/board/vrdSTiMldILiYwTMTq2xoh/--Template---The-Business-Model-Canvas--Community-?node-id=0-1&t=a8VkavXnj9oKePJO-1)  
-Reference image:  
-<img width="1920" height="1080" alt="The Business Model" src="https://github.com/user-attachments/assets/5b366c04-a31d-46ef-b0da-e5a6c30d04b7" />
+[View Business Model Canvas ](https://www.canva.com/design/DAG1TrFaW7U/z04nPuHPDLNqAc2f2JpTCw/edit?utm_content=DAG1TrFaW7U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)  
+<img width="1920" height="1080" alt="Business Model Canvas — Lost   Found App (HCMUT)" src="https://github.com/user-attachments/assets/4e53876a-c8a8-4abc-93b2-88f341a960ec" />
+
+
 ---
 [⬅️ Back to Home](./Home)
