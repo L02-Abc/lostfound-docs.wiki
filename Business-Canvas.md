@@ -39,5 +39,3 @@ This presents a strong opportunity for **Lost & Found HCMUT** to become the mode
 Reference image:  
 <img width="1920" height="1080" alt="The Business Model" src="https://github.com/user-attachments/assets/5b366c04-a31d-46ef-b0da-e5a6c30d04b7" />
 ---
-
-[← Market Research](marketResearch.md)
