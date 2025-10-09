@@ -160,3 +160,5 @@ The <b>Lost and Found – HCMUT</b> app can become the <b>first dedicated intern
 </ul>
 
 In the long term, this model can <b>expand across VNU-HCM and other universities</b>, building a <b>trusted Lost &amp; Found campus network</b> that’s safe, reliable, and community-driven.
+
+[⬅️ Back to Home](./Home)
