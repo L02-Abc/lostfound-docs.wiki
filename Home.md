@@ -18,6 +18,7 @@ _A campus-exclusive mobile app for quickly reporting, finding, and returning los
 ...
 
 ## Firebase Authentication
+--> Chỗ này thêm hình chụp giao diện ứng dụng chính chỗ sign/log
 * Sign up
 * Log in
 
