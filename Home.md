@@ -5,11 +5,21 @@
 
 _A campus-exclusive mobile app for quickly reporting, finding, and returning lost items at HCMUT_
 
-## Purpose & Goals
-- Help students reunite with lost items quickly
-- Reduce noise vs. Facebook groups
-- Verification flow for claims
-- Anonymous posting via alias usernames
+## Member
+1. 
+2.
+3.
+4.
+
+## Version
+...
+...
+...
+...
+
+## Firebase Authentication
+* Sign up
+* Log in
 
 ## Contents
 - [Project Overview](./Project-Overview)
