@@ -1,4 +1,4 @@
-# 2. Business Model Canvas — Lost & Found HCMUT
+# Business Model Canvas — Lost & Found HCMUT
 
 An overview of the **Lost & Found App** strategic model, built to help HCMUT students and staff quickly find and return lost items across campus — securely, anonymously, and efficiently.
 
