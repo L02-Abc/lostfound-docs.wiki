@@ -6,8 +6,10 @@ An overview of the **Lost & Found App** strategic model, built to help HCMUT stu
 ---
 
 ## Visual Canvas Diagram
-[View Business Model Canvas ](https://www.canva.com/design/DAG1TrFaW7U/z04nPuHPDLNqAc2f2JpTCw/edit?utm_content=DAG1TrFaW7U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)  
-<img width="1920" height="850" alt="Business Model Canvas — Lost   Found App (HCMUT) (1)" src="https://github.com/user-attachments/assets/c91efea6-e02e-4e70-ac72-a36cb40c36cb" />
+<img width="881" height="491" alt="image" src="https://github.com/user-attachments/assets/5ee2c805-608e-4d8d-b613-6d0cc0fe74a0" />
+
+
+[🔗 View Full Canvas on Canva](https://www.canva.com/design/DAG1TrFaW7U/z04nPuHPDLNqAc2f2JpTCw/edit?)
 
 
 
