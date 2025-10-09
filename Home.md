@@ -12,9 +12,9 @@ _A campus-exclusive mobile app for quickly reporting, finding, and returning los
 4.
 
 ## Version
-vd Android Studio 4.0
-vd Android Version 10
-...
+* vd Android Studio 4.0
+* vd Android Version 10
+* ...
 
 
 ## Firebase Authentication
