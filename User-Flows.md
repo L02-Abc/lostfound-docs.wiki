@@ -1,4 +1,4 @@
-
+# [Home](https://github.com/L02-Abc/lostfound-docs/wiki)
 ```mermaid
 flowchart TD
 
