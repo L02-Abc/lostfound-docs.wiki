@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h2>1. Market Research — Lost &amp; Found App Landscape</h2>
+<!--StartFragment--><html><head></head><body><h2>Market Research — Lost &amp; Found App Landscape</h2>
 
 App / Service | Key Features | Strengths | Weaknesses | Platform | Unique Traits
 -- | -- | -- | -- | -- | --
